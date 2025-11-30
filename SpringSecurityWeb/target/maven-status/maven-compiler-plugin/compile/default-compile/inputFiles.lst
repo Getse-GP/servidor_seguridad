@@ -1,0 +1,17 @@
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\config\CorsConfig.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\controller\PerfilController.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\controller\UsuarioController.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\dto\LoginRequest.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\dto\PerfilDto.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\dto\UsuarioDto.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\entity\Perfil.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\entity\Usuario.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\mapper\PerfilMapper.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\mapper\UsuarioMapper.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\repository\PerfilRepository.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\repository\UsuarioRepository.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\service\PerfilService.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\service\UsuarioService.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\serviceImpl\PerfilServiceImpl.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\serviceImpl\UsuarioServiceImpl.java
+C:\SprinTool Ejercicios\SpringSecurityWeb\src\main\java\edu\sistema\SpringSecurityWebApplication.java

@@ -1,0 +1,17 @@
+edu\sistema\mapper\UsuarioMapper.class
+edu\sistema\repository\UsuarioRepository.class
+edu\sistema\dto\LoginRequest.class
+edu\sistema\dto\PerfilDto.class
+edu\sistema\SpringSecurityWebApplication.class
+edu\sistema\entity\Perfil.class
+edu\sistema\controller\UsuarioController.class
+edu\sistema\service\UsuarioService.class
+edu\sistema\serviceImpl\PerfilServiceImpl.class
+edu\sistema\entity\Usuario.class
+edu\sistema\mapper\PerfilMapper.class
+edu\sistema\dto\UsuarioDto.class
+edu\sistema\config\CorsConfig.class
+edu\sistema\service\PerfilService.class
+edu\sistema\serviceImpl\UsuarioServiceImpl.class
+edu\sistema\controller\PerfilController.class
+edu\sistema\repository\PerfilRepository.class

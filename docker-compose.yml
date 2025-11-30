@@ -1,0 +1,41 @@
+version: '3'
+
+services:
+  #1. Microservicio Spring Security Web
+  springsecurityweb:
+
+    build: SpringSecurityWeb
+    mem_limit: 512m
+    #Mapeo del puerto de la aplicación
+    ports:
+      - "7071:7071"
+    environment:
+      #La URL apunta al nombre del servicio de MySQL 
+      DB_URL: jdbc:mysql://seguridad_db:3306/seguridad?createDatabaseIfNotExist=true&serverTimezone=UTC
+      DB_USER_NAME: root
+      DB_PASSWORD: 12345678
+
+      
+    restart: always
+    
+    depends_on:
+      seguridad_db:
+        condition: service_healthy
+
+  #2. Base de Datos MySQL para el Servicio de Auth
+  seguridad_db:
+    image: mysql:8.3.0
+    #Mapeo del puerto para acceso externo
+    ports:
+      - "3308:3306"
+    environment:
+      #Variables para inicializar el contenedor MySQL
+      MYSQL_ROOT_PASSWORD: 12345678
+      MYSQL_PASSWORD: 12345678
+      #Nombre de la BD que la aplicación usará
+      MYSQL_DATABASE: seguridad
+    restart: always
+    healthcheck:
+      test: ["CMD", "mysqladmin" ,"ping", "-h", "localhost"]
+      timeout: 10s
+      retries: 10
