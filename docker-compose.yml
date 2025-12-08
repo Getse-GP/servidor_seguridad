@@ -3,27 +3,24 @@ version: '3'
 services:
   #1. Microservicio Spring Security Web
   springsecurityweb:
-
+    
     build: SpringSecurityWeb
     mem_limit: 512m
     #Mapeo del puerto de la aplicación
     ports:
       - "7071:7071"
     environment:
-      #La URL apunta al nombre del servicio de MySQL 
-      DB_URL: jdbc:mysql://seguridad_db:3306/seguridad?createDatabaseIfNotExist=true&serverTimezone=UTC
-      DB_USER_NAME: root
-      DB_PASSWORD: 12345678
+      # Las variables de DB_... deben estar correctamente anidadas
+      DB_URL: "jdbc:mysql://seguridad_db:3306/seguridad?createDatabaseIfNotExist=true&serverTimezone=UTC"
+      DB_USER_NAME: "root"
+      DB_PASSWORD: "12345678"
 
-# --- SOLUCIÓN: FORZAR REGISTRO DE IP EN EUREKA ---
-      # 1. Preferir registrar la IP en lugar del hostname (ID del contenedor)
-      EUREKA_INSTANCE_PREFER_IP_ADDRESS: true
-      # 2. Forzar la IP específica que es accesible desde fuera del host
-      EUREKA_INSTANCE_IP_ADDRESS: 34.59.44.227
-      # 3. Asegurar que el cliente de Eureka también apunte al servidor Eureka externo
-      EUREKA_CLIENT_SERVICE_URL_DEFAULTZONE: http://34.59.44.227:8761/eureka/
+      # --- SOLUCIÓN: FORZAR REGISTRO DE IP EN EUREKA ---
+      # TODAS LAS VARIABLES DEBEN ESTAR ANIDADAS Y SER STRINGS
+      EUREKA_INSTANCE_PREFER_IP_ADDRESS: "true"
+      EUREKA_INSTANCE_IP_ADDRESS: "34.59.44.227"
+      EUREKA_CLIENT_SERVICE_URL_DEFAULTZONE: "http://34.59.44.227:8761/eureka/"
 
-      
     restart: always
     
     depends_on:
